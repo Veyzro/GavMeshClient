@@ -25,3 +25,9 @@ jobs:
           cd forge-mod
           chmod +x gradlew
           ./gradlew --no-daemon build
+
+      - name: Upload Jar Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: GAV-MISH-CLIENT-Jar
+          path: forge-mod/build/libs/*.jar
