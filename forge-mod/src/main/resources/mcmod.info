@@ -1,0 +1,16 @@
+[
+{
+  "modid": "gavmishclient",
+  "name": "GAV MISH CLIENT",
+  "description": "A lightweight Minecraft 1.8.9 PvP client. Performance first, features second.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Veyzro"],
+  "credits": "GAV MISH CLIENT Development Team",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

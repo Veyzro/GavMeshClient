@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+**/build/
+
+# Java
+*.class
+
+# IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath/
+
+# Local settings and user data
+gavmish.properties
+gavmish_crosshair.properties
+gavmish_profiles.txt
+gavmish_mod_profiles.txt
+gavmish_mod_profiles_backup.txt
+test-crosshair.gmcross
+
+# Archives
+*.zip
+*.tar.gz
+
+# Minecraft runtime
+run/
